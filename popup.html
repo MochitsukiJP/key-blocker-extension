@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Key Blocker 設定</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Key Blocker</h1>
+    <p class="description">無効化するキーを選択してください</p>
+    
+    <div class="settings">
+      <div class="setting-item">
+        <label class="checkbox-container">
+          <input type="checkbox" id="backward" checked>
+          <span class="checkmark"></span>
+          <span class="label-text">戻るボタン (Alt+←, マウスボタン3)</span>
+        </label>
+      </div>
+      
+      <div class="setting-item">
+        <label class="checkbox-container">
+          <input type="checkbox" id="forward" checked>
+          <span class="checkmark"></span>
+          <span class="label-text">進むボタン (Alt+→, マウスボタン4)</span>
+        </label>
+      </div>
+      
+      <div class="setting-item">
+        <label class="checkbox-container">
+          <input type="checkbox" id="backspace">
+          <span class="checkmark"></span>
+          <span class="label-text">Backspace キー</span>
+        </label>
+      </div>
+      
+      <div class="setting-item">
+        <label class="checkbox-container">
+          <input type="checkbox" id="f5">
+          <span class="checkmark"></span>
+          <span class="label-text">F5 キー (更新)</span>
+        </label>
+      </div>
+      
+      <div class="setting-item">
+        <label class="checkbox-container">
+          <input type="checkbox" id="escape">
+          <span class="checkmark"></span>
+          <span class="label-text">Escape キー</span>
+        </label>
+      </div>
+      
+      <div class="setting-item">
+        <label class="checkbox-container">
+          <input type="checkbox" id="enter">
+          <span class="checkmark"></span>
+          <span class="label-text">Enter キー</span>
+        </label>
+      </div>
+      
+      <div class="setting-item">
+        <label class="checkbox-container">
+          <input type="checkbox" id="tab">
+          <span class="checkmark"></span>
+          <span class="label-text">Tab キー</span>
+        </label>
+      </div>
+    </div>
+    
+    <div class="status" id="status"></div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>

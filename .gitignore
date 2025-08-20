@@ -1,0 +1,20 @@
+# Node modules
+node_modules/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Chrome extension package
+*.crx
+*.pem
+
+# Temporary files
+*.tmp
+*.log
