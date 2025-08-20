@@ -25,4 +25,3 @@
 ## 注意事項
 
 - 入力フィールド（input、textarea、contenteditable要素）では、キーの無効化は適用されません
-- アイコン画像（icon16.png、icon48.png、icon128.png）は別途用意してください
